@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Worldwide AI safety agenda · W4AIS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/agenda.css">
+<style>:root{--p:light-dark(#3f56a1,#8fa7fa);--pfg:light-dark(#fff,#211f1e);--tint:light-dark(#f2f5fe,#2a3050);--w:light-dark(#9c3d6a,#f3b3cf);--wtint:light-dark(#fbe9f1,#4a2a3a);--cab:radial-gradient(circle at 15% 85%,#f2a259 0%,transparent 45%),radial-gradient(circle at 85% 15%,#ae9ad5 0%,transparent 50%),linear-gradient(135deg,#d6897f 0%,#d6b39f 35%,#b380b8 100%);--cabfg:#fff;--cabmu:rgba(255,255,255,.92)}@media(prefers-color-scheme:dark){:root{--cab:#2a2624;--cabfg:#efe9e2;--cabmu:#b3ac9f}}</style>
+</head>
+<body>
+<div class="wrap top"><a href="./">← Agendas</a><a href="ias.html">Agenda iaS (español)</a></div>
+<header class="cab"><div class="wrap">
+  <p class="eyebrow">Worldwide · W4AIS</p>
+  <h1>Where to be in AI safety</h1>
+  <p class="desc">Every AI safety conference, summit and community event we can find, with application deadlines and a travel route without clashes. Events for women and non-binary people come first.</p>
+  <p class="act" data-actualizado></p>
+</div></header>
+<main class="wrap">
+  <div data-mujeres></div>
+  <section data-plazos></section>
+  <div class="tabs" role="tablist" data-tabs></div>
+  <section data-ruta></section>
+  <section data-todos hidden>
+    <div class="chips" role="group" data-chips></div>
+    <div class="fil">
+      <input type="search" data-buscar>
+      <label><input type="checkbox" data-presencial> <span data-txt-presencial></span></label>
+      <label><input type="checkbox" data-abierta> <span data-txt-abierta></span></label>
+    </div>
+    <p class="conteo" data-conteo></p>
+    <div data-lista></div>
+  </section>
+  <p class="fuentes" data-fuentes></p>
+</main>
+<script type="module">
+  import { cargarAgenda } from './assets/agenda.js';
+  cargarAgenda({ url: 'data/w4ais.json', idioma: 'en', mujeresPrimero: true }).catch((e) => {
+    document.querySelector('main').insertAdjacentHTML('afterbegin', '<p class="vacio">The agenda could not be loaded. Please try again later.</p>');
+    console.error(e);
+  });
+</script>
+</body>
+</html>

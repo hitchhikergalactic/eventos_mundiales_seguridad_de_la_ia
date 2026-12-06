@@ -1,0 +1,11 @@
+{
+  "name": "eventos-mundiales-seguridad-de-la-ia",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "actualizar": "node scripts/actualizar.mjs",
+    "test": "node scripts/agenda/probar.mjs",
+    "ver": "python3 -m http.server 8000"
+  }
+}

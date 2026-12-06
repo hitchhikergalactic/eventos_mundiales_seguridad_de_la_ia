@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Agenda mundial de seguridad de la IA · iaS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/agenda.css">
+<style>:root{--p:#ff4500;--tint:color-mix(in srgb,#ff4500 13%,transparent)}</style>
+</head>
+<body>
+<div class="wrap top"><a href="./">← Agendas</a><a href="w4ais.html">W4AIS agenda (English)</a></div>
+<header class="cab"><div class="wrap">
+  <p class="eyebrow">/ Agenda iaS</p>
+  <h1>Agenda mundial de seguridad de la IA</h1>
+  <p class="desc">Congresos, cumbres internacionales y eventos de la comunidad en todo el mundo, con los plazos de solicitud y una ruta de viajes que encadena los que se pueden hacer sin solapes.</p>
+  <p class="act" data-actualizado></p>
+</div></header>
+<main class="wrap">
+  <div data-mujeres></div>
+  <section data-plazos></section>
+  <div class="tabs" role="tablist" data-tabs></div>
+  <section data-ruta></section>
+  <section data-todos hidden>
+    <div class="chips" role="group" data-chips></div>
+    <div class="fil">
+      <input type="search" data-buscar>
+      <label><input type="checkbox" data-presencial> <span data-txt-presencial></span></label>
+      <label><input type="checkbox" data-abierta> <span data-txt-abierta></span></label>
+    </div>
+    <p class="conteo" data-conteo></p>
+    <div data-lista></div>
+  </section>
+  <p class="fuentes" data-fuentes></p>
+</main>
+<script type="module">
+  import { cargarAgenda } from './assets/agenda.js';
+  cargarAgenda({ url: 'data/ias.json', idioma: 'es', mujeresPrimero: false }).catch((e) => {
+    document.querySelector('main').insertAdjacentHTML('afterbegin', '<p class="vacio">No se ha podido cargar la agenda. Vuelve a intentarlo en un rato.</p>');
+    console.error(e);
+  });
+</script>
+</body>
+</html>
