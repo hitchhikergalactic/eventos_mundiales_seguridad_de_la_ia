@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T21:26:29.214Z",
+  "generatedAt": "2026-12-07T07:50:35.549Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 18,
-      "license": null,
-      "attribution": null
+      "count": 34,
+      "license": "CC-BY-4.0",
+      "attribution": "AISafety.com"
     },
     {
       "name": "lista revisada a mano",
@@ -16,45 +16,7 @@
   ],
   "events": [
     {
-      "id": "aisafety-2",
-      "name": "EA Summit: Seattle 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "deadline": null,
-      "location": "Seattle, USA",
-      "city": "Seattle",
-      "mode": "in-person",
-      "type": "Conference",
-      "host": "CEA",
-      "cost": null,
-      "url": "https://aisafety.com/api/nl/9501080242933ad2/2",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "ea",
-      "women": false,
-      "major": true
-    },
-    {
-      "id": "aisafety-1",
-      "name": "Priorities in AI Safety & Security (NeurIPS Expo)",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "deadline": "2026-12-06",
-      "location": "Sydney, Australia",
-      "city": "Sydney",
-      "mode": "in-person",
-      "type": "Workshop",
-      "host": "MATS",
-      "cost": null,
-      "url": "https://neurips.cc/virtual/2026/loc/sydney/180223",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": true
-    },
-    {
-      "id": "aisafety-3",
+      "id": "aisafety-recZOYNqE58s0lyL8",
       "name": "AI Alignment Hackathon in Brazil",
       "start": "2026-12-07",
       "end": "2026-12-12",
@@ -63,8 +25,8 @@
       "city": "Florianópolis",
       "mode": "hybrid",
       "type": "Hackathon",
-      "host": "AI Alignment Foundation",
-      "cost": null,
+      "host": "AI Alignment Foundation (AIAF)",
+      "cost": "Free (cash prize available)",
       "url": "https://aialignmentfoundation.org/hackathons/brazil-alignment-2026",
       "source": "AISafety.com",
       "confirmed": true,
@@ -73,17 +35,74 @@
       "major": false
     },
     {
-      "id": "aisafety-4",
-      "name": "Common Ground: AI Safety, translated",
+      "id": "aisafety-recFm2akclAfJNHLA",
+      "name": "Sacramento Rally: Ban RSI",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "deadline": "2026-12-07",
+      "location": "Sacramento, USA",
+      "city": "Sacramento",
+      "mode": "in-person",
+      "type": "Other",
+      "host": "Ban RSI",
+      "cost": "Free",
+      "url": "https://banrsi.ai/sacramento/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-rec54DDqW98zk4PrZ",
+      "name": "AI Compute Verification – Talk with the Singapore AI Safety Hub",
       "start": "2026-12-08",
       "end": "2026-12-08",
       "deadline": "2026-12-08",
+      "location": "Garching, Germany",
+      "city": "Garching",
+      "mode": "in-person",
+      "type": "Talk",
+      "host": "Munich AI Safety Student Initiative (MAISSI)",
+      "cost": "Free",
+      "url": "https://luma.com/xl7iowty",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-rechU8a4FQLHIXHG7",
+      "name": "AI Safety Happy Hour",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "deadline": "2026-12-08",
+      "location": "Berkeley, USA",
+      "city": "Berkeley",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "Renaissance Philanthropy",
+      "cost": "Free",
+      "url": "https://luma.com/6r1pshdl",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-reckpS18nugykQoNk",
+      "name": "Common Ground: AI Safety, translated",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "deadline": "2026-12-01",
       "location": "London, UK",
       "city": "London",
       "mode": "in-person",
       "type": "Meetup",
       "host": "AI Safety, Translated",
-      "cost": null,
+      "cost": "Free",
       "url": "https://luma.com/8rqlmvgb",
       "source": "AISafety.com",
       "confirmed": true,
@@ -92,7 +111,64 @@
       "major": false
     },
     {
-      "id": "aisafety-6",
+      "id": "aisafety-recllHtS686OsFktF",
+      "name": "Compute Verification: Café & Coworking Meetup",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "deadline": "2026-12-08",
+      "location": "Sydney, Australia",
+      "city": "Sydney",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "Sydney AI Safety Space",
+      "cost": "Free",
+      "url": "https://luma.com/7m9ra89t",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-rectmON0MDE8nBL6z",
+      "name": "AI Safety Afternoon Café: Collabs & Co-Founders",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "deadline": "2026-11-22",
+      "location": "Sydney, Australia",
+      "city": "Sydney",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "Sydney AI Safety Space",
+      "cost": "Free",
+      "url": "https://luma.com/lj8rl449",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recWq0NIffOUuQnHc",
+      "name": "Meetup: Let's talk about Recursive Self-Improvement",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "deadline": "2026-12-09",
+      "location": "San Francisco, USA",
+      "city": "San Francisco",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "AI Safety San Francisco",
+      "cost": "Free",
+      "url": "https://luma.com/aisafety-4phl",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recZeoCahsziELpae",
       "name": "Racing to the Abyss? On the Future and Risks of AI",
       "start": "2026-12-09",
       "end": "2026-12-09",
@@ -102,7 +178,7 @@
       "mode": "in-person",
       "type": "Talk",
       "host": "EA Ghent",
-      "cost": null,
+      "cost": "Free",
       "url": "https://luma.com/hh3adzuo",
       "source": "AISafety.com",
       "confirmed": true,
@@ -111,17 +187,17 @@
       "major": false
     },
     {
-      "id": "aisafety-5",
-      "name": "Rally to Ban Recursive Self-Improvement",
+      "id": "aisafety-recG2Sf7H73CZ2STE",
+      "name": "Rally to Ban Recursive Self-Improvement – Washington D.C.",
       "start": "2026-12-09",
       "end": "2026-12-09",
       "deadline": "2026-12-09",
-      "location": "Washington DC, USA",
-      "city": "Washington DC",
+      "location": "Washington D.C., USA",
+      "city": "Washington D.C.",
       "mode": "in-person",
-      "type": "Protest",
+      "type": "Other",
       "host": "People for a Pause",
-      "cost": null,
+      "cost": "Free",
       "url": "https://luma.com/4nu3rkg4",
       "source": "AISafety.com",
       "confirmed": true,
@@ -130,7 +206,45 @@
       "major": false
     },
     {
-      "id": "aisafety-7",
+      "id": "aisafety-recaW01WMJLZ7KERl",
+      "name": "Telling FIBS: catching AI deception with probes",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "deadline": "2026-12-09",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Talk",
+      "host": "Safe AI Germany (SAIGE)",
+      "cost": "Free",
+      "url": "https://luma.com/yapvsthe",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recJxc4gZ6CQd2F6f",
+      "name": "AI building AI: Yoshua Bengio in conversation",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "deadline": "2026-12-03",
+      "location": "Sydney, Australia",
+      "city": "Sydney",
+      "mode": "in-person",
+      "type": "Talk",
+      "host": "Gradient Institute",
+      "cost": "Free",
+      "url": "https://www.gradientinstitute.org/research-publications/ai-building-ai-what-would-it-take-to-trust-a-claim-of-safety-and-can-that-be-met",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recAIc9kU359iI9HC",
       "name": "AI Safety Informal Dinner · NeurIPS Paris",
       "start": "2026-12-10",
       "end": "2026-12-10",
@@ -138,9 +252,9 @@
       "location": "Paris, France",
       "city": "Paris",
       "mode": "in-person",
-      "type": "Social",
+      "type": "Meetup",
       "host": "Archana Vaidheeswaran",
-      "cost": null,
+      "cost": "Free",
       "url": "https://luma.com/ethriy47",
       "source": "AISafety.com",
       "confirmed": true,
@@ -149,7 +263,140 @@
       "major": false
     },
     {
-      "id": "aisafety-8",
+      "id": "aisafety-recHAlguV8KNxIyxH",
+      "name": "AI Safety Networking Night – Sydney Conference Week",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "deadline": "2026-11-11",
+      "location": "Sydney, Australia",
+      "city": "Sydney",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "Sydney AI Safety Space",
+      "cost": "Free",
+      "url": "https://luma.com/qw32xqfa",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-rec9IYVFPfXHf1Nlk",
+      "name": "Preserving the Human Veto: AI, Power and Who Decides",
+      "start": "2026-12-10",
+      "end": "2027-01-12",
+      "deadline": "2026-12-10",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Workshop",
+      "host": "Via Lattea",
+      "cost": "Free",
+      "url": "https://vialattea.org/workshops/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-rec3JV06SwOo6gfc4",
+      "name": "Where is AI in 2026 and Where is it Going?",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "deadline": "2026-12-10",
+      "location": "Nashville, USA",
+      "city": "Nashville",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "AI Safety Awareness Project (AISAP)",
+      "cost": "Free",
+      "url": "https://luma.com/aisap-nbuj",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-rechd8jOifRt44gXW",
+      "name": "Grantmaking 50x Hackathon",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "deadline": "2026-12-13",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Hackathon",
+      "host": "Mangrove",
+      "cost": "Free (cash prize available)",
+      "url": "https://mangrove.one/hackathon/grantmaking-50x",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recp9qraeedBd0SWQ",
+      "name": "Rogue AI: Early Warning & Attribution Hackathon",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "deadline": "2026-12-11",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Hackathon",
+      "host": "Apart Research",
+      "cost": "Free (cash prize available)",
+      "url": "https://apartresearch.com/sprints/agent-attribution-2026",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-rec53p2JXaFG6dsEO",
+      "name": "AI Horizons Forum",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "deadline": "2026-11-30",
+      "location": "San Francisco, USA",
+      "city": "San Francisco",
+      "mode": "in-person",
+      "type": "Conference",
+      "host": "Quorum",
+      "cost": "Pay to attend (assistance available)",
+      "url": "https://www.aihorizonsforum.org/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-recz266YDDGaHtF92",
+      "name": "AI Safety Social @ NeurIPS Sydney",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "deadline": "2026-12-12",
+      "location": "Sydney, Australia",
+      "city": "Sydney",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "Successif",
+      "cost": "Free",
+      "url": "https://luma.com/successif-social-neurips2026",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recrsh0zPznUuxFEc",
       "name": "EA Summit: Boston 2026",
       "start": "2026-12-12",
       "end": "2026-12-12",
@@ -158,8 +405,8 @@
       "city": "Boston",
       "mode": "in-person",
       "type": "Conference",
-      "host": "CEA",
-      "cost": null,
+      "host": "Centre for Effective Altruism (CEA)",
+      "cost": "Pay to attend (assistance available)",
       "url": "https://www.effectivealtruism.org/ea-global/events/ea-summit-boston-2026",
       "source": "AISafety.com",
       "confirmed": true,
@@ -168,17 +415,17 @@
       "major": true
     },
     {
-      "id": "aisafety-9",
+      "id": "aisafety-recGQqmEl9LdS0mDg",
       "name": "EA Summit: Bengaluru 2026",
       "start": "2026-12-13",
       "end": "2026-12-13",
-      "deadline": null,
+      "deadline": "2026-11-24",
       "location": "Bengaluru, India",
       "city": "Bengaluru",
       "mode": "in-person",
       "type": "Conference",
-      "host": "CEA",
-      "cost": null,
+      "host": "Centre for Effective Altruism (CEA)",
+      "cost": "Free",
       "url": "https://www.effectivealtruism.org/ea-global/events/ea-summit-bengaluru-2026",
       "source": "AISafety.com",
       "confirmed": true,
@@ -206,6 +453,25 @@
       "major": true
     },
     {
+      "id": "aisafety-rec6bw3Wotd7BpVWm",
+      "name": "PauseAI Norway Call",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "deadline": "2026-12-15",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Meetup",
+      "host": "PauseAI",
+      "cost": "Free",
+      "url": "https://luma.com/rh7yxj9v",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "end": "2027-01-22",
       "city": "Davos",
       "mode": "in-person",
@@ -225,7 +491,7 @@
       "major": true
     },
     {
-      "id": "aisafety-10",
+      "id": "aisafety-rec7dAReOncFJBHPk",
       "name": "Technical Innovations for AI Policy (TIAP) Brussels Conference 2027",
       "start": "2027-02-04",
       "end": "2027-02-04",
@@ -235,7 +501,7 @@
       "mode": "in-person",
       "type": "Conference",
       "host": "FAR.AI",
-      "cost": null,
+      "cost": "Free",
       "url": "https://www.far.ai/events/tiap-brussels-2027",
       "source": "AISafety.com",
       "confirmed": true,
@@ -244,7 +510,26 @@
       "major": true
     },
     {
-      "id": "aisafety-11",
+      "id": "aisafety-recPlxAWN8L1insAK",
+      "name": "Measurement, Modeling, and Management of Existential Risk (from AI)",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
+      "deadline": "2027-02-05",
+      "location": "Atlanta, USA",
+      "city": "Atlanta",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "Center for the Economic Analysis of Risk (CEAR), Maurice R. Greenberg School of Risk Science",
+      "cost": "Free",
+      "url": "https://cear.gsu.edu/event-archives/workshop-on-the-measurement-modeling-and-management-of-existential-risk-from-ai/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-recZCZs5E3nNeZ7Ns",
       "name": "International Association for Safe & Ethical AI (IASEAI): 2027 Conference",
       "start": "2027-02-09",
       "end": "2027-02-12",
@@ -253,8 +538,8 @@
       "city": "Paris",
       "mode": "in-person",
       "type": "Conference",
-      "host": "IASEAI",
-      "cost": null,
+      "host": "International Association for Safe & Ethical AI (IASEAI)",
+      "cost": "Pay to attend (assistance available)",
       "url": "https://www.iaseai.org/our-programs/iaseai27",
       "source": "AISafety.com",
       "confirmed": true,
@@ -302,7 +587,26 @@
       "major": true
     },
     {
-      "id": "aisafety-12",
+      "id": "aisafety-recNcWGRl5KA7q3Sv",
+      "name": "IntelliSym2027: Intelligence Symbiosis Workshop at AAAI-27",
+      "start": "2027-02-22",
+      "end": "2027-02-23",
+      "deadline": "2026-11-20",
+      "location": "Montréal, Canada",
+      "city": "Montréal",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "AI Alignment Network (ALIGN)",
+      "cost": "Pay to attend",
+      "url": "https://intelligence-symbiosis.net/en/events/aaai-2027-workshop",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-rec9PPW15ifwaxW8K",
       "name": "EA Global: San Francisco 2027",
       "start": "2027-03-19",
       "end": "2027-03-21",
@@ -311,8 +615,8 @@
       "city": "San Francisco",
       "mode": "in-person",
       "type": "Conference",
-      "host": "CEA",
-      "cost": null,
+      "host": "Centre for Effective Altruism (CEA)",
+      "cost": "Pay to attend (assistance available)",
       "url": "https://www.effectivealtruism.org/ea-global/events/ea-global-san-francisco-2027",
       "source": "AISafety.com",
       "confirmed": true,
@@ -321,7 +625,7 @@
       "major": true
     },
     {
-      "id": "aisafety-13",
+      "id": "aisafety-recm7jBuFipRjNLVf",
       "name": "March Against AI Extinction 2027",
       "start": "2027-04-10",
       "end": "2027-04-10",
@@ -329,9 +633,9 @@
       "location": "London, UK",
       "city": "London",
       "mode": "in-person",
-      "type": "Protest",
+      "type": "Other",
       "host": "PauseAI UK",
-      "cost": null,
+      "cost": "Free",
       "url": "https://pauseai.uk/demonstrations/march-against-ai-extinction-apr-27",
       "source": "AISafety.com",
       "confirmed": true,
@@ -340,17 +644,17 @@
       "major": false
     },
     {
-      "id": "aisafety-14",
-      "name": "Technical Innovations for AI Policy (TIAP) Washington D.C. 2027",
+      "id": "aisafety-rec5kwxv6yDjjDM5L",
+      "name": "Technical Innovations for AI Policy (TIAP) Washington D.C. Conference 2027",
       "start": "2027-04-15",
       "end": "2027-04-16",
       "deadline": "2027-04-01",
-      "location": "Washington DC, USA",
-      "city": "Washington DC",
+      "location": "Washington D.C., USA",
+      "city": "Washington D.C.",
       "mode": "in-person",
       "type": "Conference",
       "host": "FAR.AI",
-      "cost": null,
+      "cost": "Free",
       "url": "https://www.far.ai/events/tiap-dc-2027",
       "source": "AISafety.com",
       "confirmed": true,
@@ -359,7 +663,7 @@
       "major": true
     },
     {
-      "id": "aisafety-15",
+      "id": "aisafety-recyliGhTWqYvPEb4",
       "name": "San Francisco Alignment Workshop 2027",
       "start": "2027-04-24",
       "end": "2027-04-25",
@@ -369,7 +673,7 @@
       "mode": "in-person",
       "type": "Workshop",
       "host": "FAR.AI",
-      "cost": null,
+      "cost": "Pay to attend",
       "url": "https://www.far.ai/events/sf-aw-2027",
       "source": "AISafety.com",
       "confirmed": true,
@@ -416,7 +720,7 @@
       "major": true
     },
     {
-      "id": "aisafety-16",
+      "id": "aisafety-recRTvZgKiVLNWzeR",
       "name": "EA Global: London 2027",
       "start": "2027-05-28",
       "end": "2027-05-30",
@@ -425,8 +729,8 @@
       "city": "London",
       "mode": "in-person",
       "type": "Conference",
-      "host": "CEA",
-      "cost": null,
+      "host": "Centre for Effective Altruism (CEA)",
+      "cost": "Pay to attend (assistance available)",
       "url": "https://www.effectivealtruism.org/ea-global/events/ea-global-london-2027",
       "source": "AISafety.com",
       "confirmed": true,
@@ -473,17 +777,17 @@
       "major": true
     },
     {
-      "id": "aisafety-17",
+      "id": "aisafety-recqJsBTgXLslGo2C",
       "name": "AI Safety Forum 2027",
       "start": "2027-07-06",
       "end": "2027-07-07",
       "deadline": "2027-07-06",
       "location": "Sydney, Australia",
       "city": "Sydney",
-      "mode": "in-person",
+      "mode": "hybrid",
       "type": "Conference",
       "host": "Gradient Institute",
-      "cost": null,
+      "cost": "Pay to attend (assistance available)",
       "url": "https://www.aisafetyforum.au/events/2027-forum",
       "source": "AISafety.com",
       "confirmed": true,
@@ -511,17 +815,17 @@
       "major": true
     },
     {
-      "id": "aisafety-18",
+      "id": "aisafety-recAR1Nnf9H7S1wzl",
       "name": "EA Global: Washington DC 2027",
       "start": "2027-10-15",
       "end": "2027-10-17",
       "deadline": "2027-09-26",
-      "location": "Washington DC, USA",
-      "city": "Washington DC",
+      "location": "Washington D.C., USA",
+      "city": "Washington D.C.",
       "mode": "in-person",
       "type": "Conference",
-      "host": "CEA",
-      "cost": null,
+      "host": "Centre for Effective Altruism (CEA)",
+      "cost": "Pay to attend (assistance available)",
       "url": "https://www.effectivealtruism.org/ea-global/events/ea-global-washington-dc-2027",
       "source": "AISafety.com",
       "confirmed": true,
@@ -570,39 +874,31 @@
   ],
   "route": [
     {
-      "city": "Seattle",
-      "location": "Seattle, USA",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
+      "city": "Sacramento",
+      "location": "Sacramento, USA",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
       "ids": [
-        "aisafety-2"
+        "aisafety-recFm2akclAfJNHLA"
       ]
     },
     {
-      "city": "London",
-      "location": "London, UK",
+      "city": "Berkeley",
+      "location": "Berkeley, USA",
       "start": "2026-12-08",
       "end": "2026-12-08",
       "ids": [
-        "aisafety-4"
+        "aisafety-rechU8a4FQLHIXHG7"
       ]
     },
     {
-      "city": "Ghent",
-      "location": "Ghent, Belgium",
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "ids": [
-        "aisafety-6"
-      ]
-    },
-    {
-      "city": "Paris",
-      "location": "Paris, France",
+      "city": "Sydney",
+      "location": "Sydney, Australia",
       "start": "2026-12-10",
       "end": "2026-12-10",
       "ids": [
-        "aisafety-7"
+        "aisafety-recJxc4gZ6CQd2F6f",
+        "aisafety-recHAlguV8KNxIyxH"
       ]
     },
     {
@@ -611,7 +907,7 @@
       "start": "2026-12-12",
       "end": "2026-12-12",
       "ids": [
-        "aisafety-8"
+        "aisafety-recrsh0zPznUuxFEc"
       ]
     },
     {
@@ -638,7 +934,7 @@
       "start": "2027-02-04",
       "end": "2027-02-04",
       "ids": [
-        "aisafety-10"
+        "aisafety-rec7dAReOncFJBHPk"
       ]
     },
     {
@@ -647,7 +943,7 @@
       "start": "2027-02-09",
       "end": "2027-02-12",
       "ids": [
-        "aisafety-11"
+        "aisafety-recZCZs5E3nNeZ7Ns"
       ]
     },
     {
@@ -656,7 +952,8 @@
       "start": "2027-02-16",
       "end": "2027-02-23",
       "ids": [
-        "aaai-27"
+        "aaai-27",
+        "aisafety-recNcWGRl5KA7q3Sv"
       ]
     },
     {
@@ -665,7 +962,7 @@
       "start": "2027-03-19",
       "end": "2027-03-21",
       "ids": [
-        "aisafety-12"
+        "aisafety-rec9PPW15ifwaxW8K"
       ]
     },
     {
@@ -674,16 +971,16 @@
       "start": "2027-04-10",
       "end": "2027-04-10",
       "ids": [
-        "aisafety-13"
+        "aisafety-recm7jBuFipRjNLVf"
       ]
     },
     {
-      "city": "Washington DC",
-      "location": "Washington DC, USA",
+      "city": "Washington D.C.",
+      "location": "Washington D.C., USA",
       "start": "2027-04-15",
       "end": "2027-04-16",
       "ids": [
-        "aisafety-14"
+        "aisafety-rec5kwxv6yDjjDM5L"
       ]
     },
     {
@@ -692,7 +989,7 @@
       "start": "2027-04-24",
       "end": "2027-04-30",
       "ids": [
-        "aisafety-15",
+        "aisafety-recyliGhTWqYvPEb4",
         "iclr-2027"
       ]
     },
@@ -711,7 +1008,7 @@
       "start": "2027-05-28",
       "end": "2027-05-30",
       "ids": [
-        "aisafety-16"
+        "aisafety-recRTvZgKiVLNWzeR"
       ]
     },
     {
@@ -730,7 +1027,7 @@
       "start": "2027-07-06",
       "end": "2027-07-07",
       "ids": [
-        "aisafety-17"
+        "aisafety-recqJsBTgXLslGo2C"
       ]
     },
     {
@@ -743,12 +1040,12 @@
       ]
     },
     {
-      "city": "Washington DC",
-      "location": "Washington DC, USA",
+      "city": "Washington D.C.",
+      "location": "Washington D.C., USA",
       "start": "2027-10-15",
       "end": "2027-10-17",
       "ids": [
-        "aisafety-18"
+        "aisafety-recAR1Nnf9H7S1wzl"
       ]
     },
     {
