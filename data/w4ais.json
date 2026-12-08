@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-07T07:50:35.549Z",
+  "generatedAt": "2026-12-08T19:01:53.914Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 34,
+      "count": 33,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
     {
       "name": "WISE (Women in Safety and Ethics)",
       "url": "https://luma.com/wisecommunity",
-      "count": 0
+      "count": 1
     },
     {
       "name": "WAIE+ (Women in AI Ethics)",
@@ -43,25 +43,6 @@
       "host": "AI Alignment Foundation (AIAF)",
       "cost": "Free (cash prize available)",
       "url": "https://aialignmentfoundation.org/hackathons/brazil-alignment-2026",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
-      "id": "aisafety-recFm2akclAfJNHLA",
-      "name": "Sacramento Rally: Ban RSI",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "deadline": "2026-12-07",
-      "location": "Sacramento, USA",
-      "city": "Sacramento",
-      "mode": "in-person",
-      "type": "Other",
-      "host": "Ban RSI",
-      "cost": "Free",
-      "url": "https://banrsi.ai/sacramento/",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -130,7 +111,7 @@
       "name": "Compute Verification: Café & Coworking Meetup",
       "start": "2026-12-08",
       "end": "2026-12-08",
-      "deadline": "2026-12-08",
+      "deadline": "2026-12-06",
       "location": "Sydney, Australia",
       "city": "Sydney",
       "mode": "in-person",
@@ -484,6 +465,25 @@
       "confirmed": true,
       "category": "safety",
       "women": false,
+      "major": false
+    },
+    {
+      "id": "luma-evt-l4GTtsGHF1vxGwJ",
+      "name": "Wine Wednesdays with WISE: December 2026",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "deadline": null,
+      "location": "Paris, France",
+      "city": "Paris",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "WISE (Women in Safety and Ethics)",
+      "cost": null,
+      "url": "https://luma.com/nel12mx4",
+      "source": "Luma: WISE (Women in Safety and Ethics)",
+      "confirmed": true,
+      "category": "safety",
+      "women": true,
       "major": false
     },
     {
@@ -1003,29 +1003,13 @@
   ],
   "route": [
     {
-      "city": "Sacramento",
-      "location": "Sacramento, USA",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "ids": [
-        "aisafety-recFm2akclAfJNHLA"
-      ]
-    },
-    {
-      "city": "Berkeley",
-      "location": "Berkeley, USA",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "ids": [
-        "aisafety-rechU8a4FQLHIXHG7"
-      ]
-    },
-    {
       "city": "Sydney",
       "location": "Sydney, Australia",
-      "start": "2026-12-10",
+      "start": "2026-12-08",
       "end": "2026-12-10",
       "ids": [
+        "aisafety-recllHtS686OsFktF",
+        "aisafety-rectmON0MDE8nBL6z",
         "aisafety-recJxc4gZ6CQd2F6f",
         "aisafety-recHAlguV8KNxIyxH"
       ]
