@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T19:01:53.914Z",
+  "generatedAt": "2026-12-09T21:40:50.062Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 33,
+      "count": 30,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
@@ -35,84 +35,8 @@
       "major": false
     },
     {
-      "id": "aisafety-rec54DDqW98zk4PrZ",
-      "name": "AI Compute Verification – Talk with the Singapore AI Safety Hub",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "deadline": "2026-12-08",
-      "location": "Garching, Germany",
-      "city": "Garching",
-      "mode": "in-person",
-      "type": "Talk",
-      "host": "Munich AI Safety Student Initiative (MAISSI)",
-      "cost": "Free",
-      "url": "https://luma.com/xl7iowty",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
-      "id": "aisafety-rechU8a4FQLHIXHG7",
-      "name": "AI Safety Happy Hour",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "deadline": "2026-12-08",
-      "location": "Berkeley, USA",
-      "city": "Berkeley",
-      "mode": "in-person",
-      "type": "Meetup",
-      "host": "Renaissance Philanthropy",
-      "cost": "Free",
-      "url": "https://luma.com/6r1pshdl",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
-      "id": "aisafety-reckpS18nugykQoNk",
-      "name": "Common Ground: AI Safety, translated",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "deadline": "2026-12-01",
-      "location": "London, UK",
-      "city": "London",
-      "mode": "in-person",
-      "type": "Meetup",
-      "host": "AI Safety, Translated",
-      "cost": "Free",
-      "url": "https://luma.com/8rqlmvgb",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
-      "id": "aisafety-recllHtS686OsFktF",
-      "name": "Compute Verification: Café & Coworking Meetup",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "deadline": "2026-12-06",
-      "location": "Sydney, Australia",
-      "city": "Sydney",
-      "mode": "in-person",
-      "type": "Meetup",
-      "host": "Sydney AI Safety Space",
-      "cost": "Free",
-      "url": "https://luma.com/7m9ra89t",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
       "id": "aisafety-rectmON0MDE8nBL6z",
-      "name": "AI Safety Afternoon Café: Collabs & Co-Founders",
+      "name": "Founders in AI Safety: Café Discussion",
       "start": "2026-12-09",
       "end": "2026-12-09",
       "deadline": "2026-11-22",
@@ -453,6 +377,25 @@
       "major": false
     },
     {
+      "id": "aisafety-recSWTy1Gd1C3CQco",
+      "name": "Where is AI in 2026 and Where is it Going?",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "deadline": "2026-12-21",
+      "location": "San Francisco, USA",
+      "city": "San Francisco",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "AI Safety Awareness Project (AISAP)",
+      "cost": "Free",
+      "url": "https://luma.com/1wia0g9l",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
       "end": "2027-01-22",
       "city": "Davos",
       "mode": "in-person",
@@ -570,7 +513,7 @@
     {
       "id": "aisafety-recNcWGRl5KA7q3Sv",
       "name": "IntelliSym2027: Intelligence Symbiosis Workshop at AAAI-27",
-      "start": "2027-02-22",
+      "start": "2027-02-23",
       "end": "2027-02-23",
       "deadline": "2026-11-20",
       "location": "Montréal, Canada",
@@ -857,10 +800,9 @@
     {
       "city": "Sydney",
       "location": "Sydney, Australia",
-      "start": "2026-12-08",
+      "start": "2026-12-09",
       "end": "2026-12-10",
       "ids": [
-        "aisafety-recllHtS686OsFktF",
         "aisafety-rectmON0MDE8nBL6z",
         "aisafety-recJxc4gZ6CQd2F6f",
         "aisafety-recHAlguV8KNxIyxH"
@@ -882,6 +824,15 @@
       "end": "2026-12-18",
       "ids": [
         "igf-2026"
+      ]
+    },
+    {
+      "city": "San Francisco",
+      "location": "San Francisco, USA",
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "ids": [
+        "aisafety-recSWTy1Gd1C3CQco"
       ]
     },
     {
