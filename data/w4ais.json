@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:54:45.600Z",
+  "generatedAt": "2026-12-12T22:42:32.087Z",
   "sources": [
     {
       "name": "AISafety.com",
@@ -11,7 +11,7 @@
     {
       "name": "WISE (Women in Safety and Ethics)",
       "url": "https://luma.com/wisecommunity",
-      "count": 1
+      "count": 2
     },
     {
       "name": "WAIE+ (Women in AI Ethics)",
@@ -252,6 +252,25 @@
       "host": "WISE (Women in Safety and Ethics)",
       "cost": null,
       "url": "https://luma.com/nel12mx4",
+      "source": "Luma: WISE (Women in Safety and Ethics)",
+      "confirmed": true,
+      "category": "safety",
+      "women": true,
+      "major": false
+    },
+    {
+      "id": "luma-evt-BeHRnexIUJS7MoU",
+      "name": "WISE Delhi - Touch Grass, Talk AI🌱",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "deadline": null,
+      "location": "Central Delhi, India",
+      "city": "Central Delhi",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "WISE (Women in Safety and Ethics)",
+      "cost": null,
+      "url": "https://luma.com/jlh56yl1",
       "source": "Luma: WISE (Women in Safety and Ethics)",
       "confirmed": true,
       "category": "safety",
