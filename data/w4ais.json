@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T22:42:32.087Z",
+  "generatedAt": "2026-12-13T22:14:04.089Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 23,
+      "count": 20,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
@@ -31,30 +31,11 @@
   ],
   "events": [
     {
-      "id": "aisafety-recZOYNqE58s0lyL8",
-      "name": "AI Alignment Hackathon in Brazil",
-      "start": "2026-12-07",
-      "end": "2026-12-12",
-      "deadline": "2026-12-07",
-      "location": "Florianópolis, Brazil",
-      "city": "Florianópolis",
-      "mode": "hybrid",
-      "type": "Hackathon",
-      "host": "AI Alignment Foundation (AIAF)",
-      "cost": "Free (cash prize available)",
-      "url": "https://aialignmentfoundation.org/hackathons/brazil-alignment-2026",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
       "id": "aisafety-rec9IYVFPfXHf1Nlk",
       "name": "Preserving the Human Veto: AI, Power and Who Decides",
       "start": "2026-12-10",
       "end": "2027-01-12",
-      "deadline": "2026-12-10",
+      "deadline": "2027-01-12",
       "location": null,
       "city": null,
       "mode": "online",
@@ -122,44 +103,6 @@
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
-      "women": false,
-      "major": true
-    },
-    {
-      "id": "aisafety-recz266YDDGaHtF92",
-      "name": "AI Safety Social @ NeurIPS Sydney",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "deadline": "2026-12-12",
-      "location": "Sydney, Australia",
-      "city": "Sydney",
-      "mode": "in-person",
-      "type": "Meetup",
-      "host": "Successif",
-      "cost": "Free",
-      "url": "https://luma.com/successif-social-neurips2026",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
-      "id": "aisafety-recrsh0zPznUuxFEc",
-      "name": "EA Summit: Boston 2026",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "deadline": "2026-12-07",
-      "location": "Boston, USA",
-      "city": "Boston",
-      "mode": "in-person",
-      "type": "Conference",
-      "host": "Centre for Effective Altruism (CEA)",
-      "cost": "Pay to attend (assistance available)",
-      "url": "https://www.effectivealtruism.org/ea-global/events/ea-summit-boston-2026",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "ea",
       "women": false,
       "major": true
     },
@@ -832,21 +775,30 @@
   ],
   "route": [
     {
-      "city": "Boston",
-      "location": "Boston, USA",
+      "city": "San Francisco",
+      "location": "San Francisco, USA",
       "start": "2026-12-12",
-      "end": "2026-12-12",
+      "end": "2026-12-13",
       "ids": [
-        "aisafety-recrsh0zPznUuxFEc"
+        "aisafety-rec53p2JXaFG6dsEO"
       ]
     },
     {
-      "city": "Nairobi",
-      "location": "Nairobi, Kenya",
-      "start": "2026-12-14",
-      "end": "2026-12-18",
+      "city": "Paris",
+      "location": "Paris, France",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
       "ids": [
-        "igf-2026"
+        "luma-evt-l4GTtsGHF1vxGwJ"
+      ]
+    },
+    {
+      "city": "Central Delhi",
+      "location": "Central Delhi, India",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "ids": [
+        "luma-evt-BeHRnexIUJS7MoU"
       ]
     },
     {
