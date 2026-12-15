@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T22:14:04.089Z",
+  "generatedAt": "2026-12-15T02:39:11.547Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 20,
+      "count": 15,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
@@ -35,82 +35,6 @@
       "major": true
     },
     {
-      "id": "aisafety-rechd8jOifRt44gXW",
-      "name": "Grantmaking 50x Hackathon",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "deadline": "2026-12-13",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Hackathon",
-      "host": "Mangrove",
-      "cost": "Free (cash prize available)",
-      "url": "https://mangrove.one/hackathon/grantmaking-50x",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
-      "id": "aisafety-recp9qraeedBd0SWQ",
-      "name": "Rogue AI: Early Warning & Attribution Hackathon",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "deadline": "2026-12-11",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Hackathon",
-      "host": "Apart Research",
-      "cost": "Free (cash prize available)",
-      "url": "https://apartresearch.com/sprints/agent-attribution-2026",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
-      "id": "aisafety-rec53p2JXaFG6dsEO",
-      "name": "AI Horizons Forum",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "deadline": "2026-11-30",
-      "location": "San Francisco, USA",
-      "city": "San Francisco",
-      "mode": "in-person",
-      "type": "Conference",
-      "host": "Quorum",
-      "cost": "Pay to attend (assistance available)",
-      "url": "https://www.aihorizonsforum.org/",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": true
-    },
-    {
-      "id": "aisafety-recGQqmEl9LdS0mDg",
-      "name": "EA Summit: Bengaluru 2026",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "deadline": "2026-11-24",
-      "location": "Bengaluru, India",
-      "city": "Bengaluru",
-      "mode": "in-person",
-      "type": "Conference",
-      "host": "Centre for Effective Altruism (CEA)",
-      "cost": "Free",
-      "url": "https://www.effectivealtruism.org/ea-global/events/ea-summit-bengaluru-2026",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "ea",
-      "women": false,
-      "major": true
-    },
-    {
       "end": "2026-12-18",
       "city": "Nairobi",
       "mode": "in-person",
@@ -128,25 +52,6 @@
       "access": "Abierto con registro; se pueden proponer sesiones.",
       "weight": 5,
       "major": true
-    },
-    {
-      "id": "aisafety-recmfDX4EFALe6TYA",
-      "name": "We Need to Talk: Good Luck, Have Fun, Don't Die",
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "deadline": "2026-12-14",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Other",
-      "host": "Women Who Do Data (W2D2)",
-      "cost": "Free",
-      "url": "https://luma.com/u2qrac3h",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": true,
-      "major": false
     },
     {
       "id": "aisafety-rec6bw3Wotd7BpVWm",
@@ -608,12 +513,20 @@
   ],
   "route": [
     {
+      "city": "Nairobi",
+      "location": "Nairobi, Kenia",
+      "start": "2026-12-14",
+      "end": "2026-12-18",
+      "ids": [
+        "igf-2026"
+      ]
+    },
+    {
       "city": "San Francisco",
       "location": "San Francisco, USA",
-      "start": "2026-12-12",
+      "start": "2026-12-21",
       "end": "2026-12-21",
       "ids": [
-        "aisafety-rec53p2JXaFG6dsEO",
         "aisafety-recSWTy1Gd1C3CQco"
       ]
     },
