@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T02:39:11.547Z",
+  "generatedAt": "2026-12-16T02:38:10.396Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 15,
+      "count": 14,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
@@ -67,25 +67,6 @@
       "access": "Open with registration; session proposals accepted.",
       "weight": 5,
       "major": true
-    },
-    {
-      "id": "aisafety-rec6bw3Wotd7BpVWm",
-      "name": "PauseAI Norway Call",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "deadline": "2026-12-15",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Meetup",
-      "host": "PauseAI",
-      "cost": "Free",
-      "url": "https://luma.com/rh7yxj9v",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
     },
     {
       "id": "luma-evt-l4GTtsGHF1vxGwJ",
@@ -364,7 +345,7 @@
       "location": "London, UK",
       "city": "London",
       "mode": "in-person",
-      "type": "Other",
+      "type": "Protest",
       "host": "PauseAI UK",
       "cost": "Free",
       "url": "https://pauseai.uk/demonstrations/march-against-ai-extinction-apr-27",
