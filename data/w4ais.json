@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:38:10.396Z",
+  "generatedAt": "2026-12-17T13:44:51.490Z",
   "sources": [
     {
       "name": "AISafety.com",
@@ -11,7 +11,7 @@
     {
       "name": "WISE (Women in Safety and Ethics)",
       "url": "https://luma.com/wisecommunity",
-      "count": 2
+      "count": 1
     },
     {
       "name": "WAIE+ (Women in AI Ethics)",
@@ -67,25 +67,6 @@
       "access": "Open with registration; session proposals accepted.",
       "weight": 5,
       "major": true
-    },
-    {
-      "id": "luma-evt-l4GTtsGHF1vxGwJ",
-      "name": "Wine Wednesdays with WISE: December 2026",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "deadline": null,
-      "location": "Paris, France",
-      "city": "Paris",
-      "mode": "in-person",
-      "type": "Meetup",
-      "host": "WISE (Women in Safety and Ethics)",
-      "cost": null,
-      "url": "https://luma.com/nel12mx4",
-      "source": "Luma: WISE (Women in Safety and Ethics)",
-      "confirmed": true,
-      "category": "safety",
-      "women": true,
-      "major": false
     },
     {
       "id": "luma-evt-BeHRnexIUJS7MoU",
