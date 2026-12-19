@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T13:20:33.738Z",
+  "generatedAt": "2026-12-19T12:44:38.551Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 24,
+      "count": 21,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
@@ -33,82 +33,6 @@
       "category": "safety",
       "women": false,
       "major": true
-    },
-    {
-      "end": "2026-12-18",
-      "city": "Nairobi",
-      "mode": "in-person",
-      "women": false,
-      "confirmed": true,
-      "source": "manual",
-      "id": "igf-2026",
-      "name": "Foro para la Gobernanza de Internet (IGF 2026)",
-      "start": "2026-12-14",
-      "location": "Nairobi, Kenia",
-      "category": "governance",
-      "host": "ONU",
-      "url": "https://www.intgovforum.org/en",
-      "sourceUrl": "https://intgovforum.org/ar/node/23511",
-      "access": "Abierto con registro; se pueden proponer sesiones.",
-      "weight": 5,
-      "major": true
-    },
-    {
-      "id": "aisafety-rec3EbrOMM2q0CmDM",
-      "name": "BASE Fellowship Symposium: Cohort 2",
-      "start": "2026-12-17",
-      "end": "2026-12-18",
-      "deadline": "2026-12-18",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Conference",
-      "host": "Black in AI Safety and Ethics (BASE)",
-      "cost": "Free",
-      "url": "https://luma.com/803j4mzj",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": true
-    },
-    {
-      "id": "aisafety-recznOwstXMeEoFjT",
-      "name": "2027 AI Forecast: From Doom To Hope",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "deadline": "2026-12-18",
-      "location": "Stockholm, Sweden",
-      "city": "Stockholm",
-      "mode": "in-person",
-      "type": "Talk",
-      "host": "AI Safety Sweden",
-      "cost": "Free",
-      "url": "https://luma.com/0wutzxpg",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
-      "id": "aisafety-recVztRJEtw7fm3xy",
-      "name": "Seattle | AI Safety/Alignment Claude Meetup: Invited Research Talks",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "deadline": "2026-12-18",
-      "location": "Seattle, USA",
-      "city": "Seattle",
-      "mode": "in-person",
-      "type": "Meetup",
-      "host": "Claude Community Events",
-      "cost": "Free",
-      "url": "https://luma.com/claude-6tdu",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
     },
     {
       "id": "aisafety-reckOS1XycJT4umNZ",
@@ -683,15 +607,6 @@
     }
   ],
   "route": [
-    {
-      "city": "Nairobi",
-      "location": "Nairobi, Kenia",
-      "start": "2026-12-14",
-      "end": "2026-12-18",
-      "ids": [
-        "igf-2026"
-      ]
-    },
     {
       "city": "San Francisco",
       "location": "San Francisco, USA",
