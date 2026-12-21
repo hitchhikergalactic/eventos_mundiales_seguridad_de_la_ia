@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:44:38.551Z",
+  "generatedAt": "2026-12-21T16:10:07.056Z",
   "sources": [
     {
       "name": "AISafety.com",
@@ -11,7 +11,7 @@
     {
       "name": "WISE (Women in Safety and Ethics)",
       "url": "https://luma.com/wisecommunity",
-      "count": 0
+      "count": 1
     },
     {
       "name": "WAIE+ (Women in AI Ethics)",
@@ -219,6 +219,25 @@
       "access": "Invitation only; the way in is the side events that week.",
       "weight": 3,
       "major": true
+    },
+    {
+      "id": "luma-evt-XQAxNUgV5t8HK6t",
+      "name": "Women in AI Safety and Ethics (WISE) Brussels - New Year's Cheers",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "deadline": null,
+      "location": "Bruxelles, Belgium",
+      "city": "Bruxelles",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "WISE (Women in Safety and Ethics)",
+      "cost": null,
+      "url": "https://luma.com/4fptuzd1",
+      "source": "Luma: WISE (Women in Safety and Ethics)",
+      "confirmed": true,
+      "category": "safety",
+      "women": true,
+      "major": false
     },
     {
       "end": "2027-01-22",
