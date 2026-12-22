@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T16:10:07.056Z",
+  "generatedAt": "2026-12-22T14:36:18.886Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 21,
+      "count": 19,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
@@ -43,44 +43,6 @@
       "host": "Via Lattea",
       "cost": "Free",
       "url": "https://vialattea.org/workshops/",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": true
-    },
-    {
-      "id": "aisafety-reckOS1XycJT4umNZ",
-      "name": "AI & CBRN Risks, with a Focus on Biosecurity",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "deadline": "2026-12-21",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Talk",
-      "host": "Women4AISafety (W4AIS)",
-      "cost": "Free",
-      "url": "https://luma.com/qfa53j0h",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": true,
-      "major": false
-    },
-    {
-      "id": "aisafety-recSWTy1Gd1C3CQco",
-      "name": "Where is AI in 2026 and Where is it Going?",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
-      "deadline": "2026-12-21",
-      "location": "San Francisco, USA",
-      "city": "San Francisco",
-      "mode": "in-person",
-      "type": "Workshop",
-      "host": "AI Safety Awareness Project (AISAP)",
-      "cost": "Free",
-      "url": "https://luma.com/1wia0g9l",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -758,10 +720,9 @@
     {
       "city": "San Francisco",
       "location": "San Francisco, USA",
-      "start": "2026-12-21",
+      "start": "2027-01-07",
       "end": "2027-01-07",
       "ids": [
-        "aisafety-recSWTy1Gd1C3CQco",
         "aisafety-recTGFh7oGiV0R9D0"
       ]
     },
