@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-22T14:36:18.886Z",
+  "generatedAt": "2026-12-23T14:18:57.263Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 19,
+      "count": 18,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
     {
       "name": "WISE (Women in Safety and Ethics)",
       "url": "https://luma.com/wisecommunity",
-      "count": 1
+      "count": 2
     },
     {
       "name": "WAIE+ (Women in AI Ethics)",
@@ -48,25 +48,6 @@
       "category": "safety",
       "women": false,
       "major": true
-    },
-    {
-      "id": "aisafety-recx2H35Fe6qGM8U7",
-      "name": "Getting Into AI Safety",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "deadline": "2026-12-22",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Talk",
-      "host": "Black in AI Safety and Ethics (BASE)",
-      "cost": "Free",
-      "url": "https://luma.com/paujor47",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
     },
     {
       "id": "aisafety-recwqhn3vFQCTVknE",
@@ -221,6 +202,25 @@
       "major": true
     },
     {
+      "id": "luma-evt-rB5dMEbge7O0v2S",
+      "name": "WISE DC Author Series | Disrupting Politics with Katie Harbath",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "deadline": null,
+      "location": "Washington, United States",
+      "city": "Washington",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "WISE (Women in Safety and Ethics)",
+      "cost": null,
+      "url": "https://luma.com/wl3s8vxo",
+      "source": "Luma: WISE (Women in Safety and Ethics)",
+      "confirmed": true,
+      "category": "safety",
+      "women": true,
+      "major": false
+    },
+    {
       "id": "aisafety-rec7dAReOncFJBHPk",
       "name": "Technical Innovations for AI Policy (TIAP) Brussels Conference 2027",
       "start": "2027-02-04",
@@ -263,7 +263,7 @@
       "name": "International Association for Safe & Ethical AI (IASEAI): 2027 Conference",
       "start": "2027-02-09",
       "end": "2027-02-12",
-      "deadline": "2027-01-15",
+      "deadline": "2027-01-22",
       "location": "Paris, France",
       "city": "Paris",
       "mode": "in-person",
@@ -375,6 +375,25 @@
       "major": true
     },
     {
+      "id": "aisafety-recm7jBuFipRjNLVf",
+      "name": "March to Freeze AI",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "deadline": "2027-03-13",
+      "location": "London, UK",
+      "city": "London",
+      "mode": "in-person",
+      "type": "Protest",
+      "host": "PauseAI UK",
+      "cost": "Free",
+      "url": "https://pauseai.uk/demonstrations/march-to-freeze-ai-mar-27",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-rec9PPW15ifwaxW8K",
       "name": "EA Global: San Francisco 2027",
       "start": "2027-03-19",
@@ -392,25 +411,6 @@
       "category": "ea",
       "women": false,
       "major": true
-    },
-    {
-      "id": "aisafety-recm7jBuFipRjNLVf",
-      "name": "March Against AI Extinction 2027",
-      "start": "2027-04-10",
-      "end": "2027-04-10",
-      "deadline": "2027-04-10",
-      "location": "London, UK",
-      "city": "London",
-      "mode": "in-person",
-      "type": "Protest",
-      "host": "PauseAI UK",
-      "cost": "Free",
-      "url": "https://pauseai.uk/demonstrations/march-against-ai-extinction-apr-27",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
     },
     {
       "id": "aisafety-rec5kwxv6yDjjDM5L",
@@ -770,15 +770,6 @@
       "end": "2027-03-19",
       "ids": [
         "csw71"
-      ]
-    },
-    {
-      "city": "London",
-      "location": "London, UK",
-      "start": "2027-04-10",
-      "end": "2027-04-10",
-      "ids": [
-        "aisafety-recm7jBuFipRjNLVf"
       ]
     },
     {
