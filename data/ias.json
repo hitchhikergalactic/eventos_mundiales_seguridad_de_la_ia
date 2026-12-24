@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T14:18:57.263Z",
+  "generatedAt": "2026-12-24T14:19:57.147Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 18,
+      "count": 39,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
@@ -35,6 +35,63 @@
       "major": true
     },
     {
+      "id": "aisafety-reczfT9cFKaIXrAnd",
+      "name": "AI & You Interactive Film Screening",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "deadline": "2026-12-28",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Other",
+      "host": "PauseAI UK",
+      "cost": "Free",
+      "url": "https://luma.com/vl7njt4p",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recBGQeaudwRaXeGR",
+      "name": "CA AI Safety Advocacy Bootcamp",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "deadline": "2026-12-29",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Workshop",
+      "host": "California Advocacy for Pacing and Safeguards (CAPS)",
+      "cost": "Free",
+      "url": "https://luma.com/aen3v4m2",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-recAuu901fgvmutjl",
+      "name": "PauseAI en Español: How to Talk About AI Risk and the Pause",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "deadline": "2026-12-29",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Workshop",
+      "host": "PauseAI en Español",
+      "cost": "Free",
+      "url": "https://luma.com/6hlgjyf3",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
       "id": "aisafety-recwqhn3vFQCTVknE",
       "name": "PauseAI Slovakia First Country Call",
       "start": "2026-12-30",
@@ -47,6 +104,25 @@
       "host": "PauseAI",
       "cost": "Free",
       "url": "https://luma.com/3e4a2uez",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recZdlNeFOYiTG6dv",
+      "name": "PauseAI Leeds – Intro Event",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "deadline": "2027-01-04",
+      "location": "Leeds, UK",
+      "city": "Leeds",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "PauseAI",
+      "cost": "Free",
+      "url": "https://luma.com/37s6mwv8",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -111,6 +187,101 @@
       "major": false
     },
     {
+      "id": "aisafety-reccxcl10OFqMng3I",
+      "name": "Superintelligent AI and Loss of Control",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "deadline": "2027-01-09",
+      "location": "Edison, USA",
+      "city": "Edison",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "AI Safety Awareness Project (AISAP)",
+      "cost": "Free",
+      "url": "https://luma.com/aisap-w8mm",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-rectwY3k9VJ6YfGv0",
+      "name": "Eight Ways AI Could Lead to Existential Catastrophe",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "deadline": "2027-01-12",
+      "location": "Montréal, Canada",
+      "city": "Montréal",
+      "mode": "hybrid",
+      "type": "Talk",
+      "host": "AI Safety Montréal",
+      "cost": "Free",
+      "url": "https://luma.com/ebjjfr6h",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recFW7SyoixLwSN21",
+      "name": "The Importance of Model Specs and Constitutions for AI Safety",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "deadline": "2027-01-12",
+      "location": "Berlin, Germany",
+      "city": "Berlin",
+      "mode": "in-person",
+      "type": "Talk",
+      "host": "Berlin Learning & Intelligent Systems Society (BLISS)",
+      "cost": "Free",
+      "url": "https://luma.com/u07yyszx",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recjbjndRbD8efMxb",
+      "name": "Characterizing Capability Progress Hackathon",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "deadline": "2027-01-15",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Hackathon",
+      "host": "Apart Research, UK AI Security Institute (UK AISI)",
+      "cost": "Free (cash prize available)",
+      "url": "https://apartresearch.com/sprints/capability-progress-2027",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recMt8Xftyh0zY5Pi",
+      "name": "Open Problems in Software-Based Compute Verification",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "deadline": "2027-01-15",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Talk",
+      "host": "Institute for the AI Century",
+      "cost": "Free",
+      "url": "https://www.aicentury.ai/events/open-problems-compute-verification/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-rec8blXzr29iwELVS",
       "name": "AI Safety Virtual Songwriting Retreat",
       "start": "2027-01-16",
@@ -128,6 +299,25 @@
       "category": "safety",
       "women": false,
       "major": false
+    },
+    {
+      "id": "aisafety-recCOPEvrmMHGUM1U",
+      "name": "SAFL AI Research Symposium 2027",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "deadline": "2027-01-16",
+      "location": "Bengaluru, India",
+      "city": "Bengaluru",
+      "mode": "in-person",
+      "type": "Conference",
+      "host": "Secure AI Futures Lab (SAFL)",
+      "cost": "Free",
+      "url": "https://luma.com/8qj4cthz",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
     },
     {
       "end": "2027-01-22",
@@ -149,6 +339,63 @@
       "major": true
     },
     {
+      "id": "aisafety-recghmwj1UBzFHDrS",
+      "name": "Entrepreneurship in AI Safety",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "deadline": "2027-01-19",
+      "location": "London, UK",
+      "city": "London",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "Ai Salon",
+      "cost": "Free",
+      "url": "https://luma.com/w59qhpan",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-rec23238TlO11GTCB",
+      "name": "Olle Haggstrom: AI Professor on Advocacy & the Way Forward",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "deadline": "2027-01-20",
+      "location": "Stockholm, Sweden",
+      "city": "Stockholm",
+      "mode": "in-person",
+      "type": "Talk",
+      "host": "AI Safety Sweden",
+      "cost": "Free",
+      "url": "https://luma.com/8ee57pyu",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recCRroipuT5bJOew",
+      "name": "US-China Collaboration on AI Safety: A Lab-First Path",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "deadline": "2027-01-27",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Talk",
+      "host": "Institute for the AI Century",
+      "cost": "Free",
+      "url": "https://www.aicentury.ai/events/us-china-collaboration-ai-safety/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-rec7dAReOncFJBHPk",
       "name": "Technical Innovations for AI Policy (TIAP) Brussels Conference 2027",
       "start": "2027-02-04",
@@ -164,6 +411,25 @@
       "source": "AISafety.com",
       "confirmed": true,
       "category": "governance",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-rectGNvKLdmlcqvs5",
+      "name": "Journalists x Technical AI Safety Workshop",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "deadline": "2027-02-05",
+      "location": "Berlin, Germany",
+      "city": "Berlin",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "Safe AI Germany (SAIGE)",
+      "cost": "Free",
+      "url": "https://safeaigermany.org/programmes/journalists-workshop/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
       "women": false,
       "major": true
     },
@@ -249,7 +515,7 @@
       "name": "Geoffrey Hinton & Yuval Noah Harari: AI and Humanity’s Future",
       "start": "2027-02-17",
       "end": "2027-02-17",
-      "deadline": "2027-02-17",
+      "deadline": "2026-12-22",
       "location": "London, UK",
       "city": "London",
       "mode": "in-person",
@@ -283,8 +549,84 @@
       "major": true
     },
     {
+      "id": "aisafety-rec3PH7eyf2pieT6p",
+      "name": "Q&A Working in technical AI safety",
+      "start": "2027-02-24",
+      "end": "2027-02-24",
+      "deadline": "2027-02-24",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Talk",
+      "host": "Successif",
+      "cost": "Free",
+      "url": "https://luma.com/48wlmcjm",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recgBRnKbBH4KUz73",
+      "name": "Danish AI Safety Conference 2027",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "deadline": "2027-02-27",
+      "location": "Copenhagen, Denmark",
+      "city": "Copenhagen",
+      "mode": "in-person",
+      "type": "Conference",
+      "host": "Søren Elverlin",
+      "cost": "Free",
+      "url": "https://aisafetyconference.dk/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-recRxmLzEJQe8kNYM",
+      "name": "EA Summit: Barcelona 2027",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "deadline": "2027-02-13",
+      "location": "Barcelona, Spain",
+      "city": "Barcelona",
+      "mode": "in-person",
+      "type": "Conference",
+      "host": "Centre for Effective Altruism (CEA)",
+      "cost": "Pay to attend (assistance available)",
+      "url": "https://www.effectivealtruism.org/ea-global/events/ea-summit-barcelona-2027",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "ea",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-recMcOQHNEcHhPbEk",
+      "name": "PauseCon: UK 2027",
+      "start": "2027-02-27",
+      "end": "2027-03-02",
+      "deadline": "2027-02-12",
+      "location": "London, UK",
+      "city": "London",
+      "mode": "in-person",
+      "type": "Conference",
+      "host": "PauseAI UK",
+      "cost": "Free (assistance available)",
+      "url": "https://pauseai.uk/pausecon-uk-2027",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
       "id": "aisafety-recm7jBuFipRjNLVf",
-      "name": "March to Freeze AI",
+      "name": "March to Freeze AI (London)",
       "start": "2027-03-13",
       "end": "2027-03-13",
       "deadline": "2027-03-13",
@@ -295,6 +637,25 @@
       "host": "PauseAI UK",
       "cost": "Free",
       "url": "https://pauseai.uk/demonstrations/march-to-freeze-ai-mar-27",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recbvoUqsd8x3QKHR",
+      "name": "March to Freeze AI (San Francisco)",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "deadline": "2027-03-13",
+      "location": "San Francisco, USA",
+      "city": "San Francisco",
+      "mode": "in-person",
+      "type": "Protest",
+      "host": "March to Freeze AI",
+      "cost": "Free",
+      "url": "https://marchtofreeze.ai/",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -317,6 +678,25 @@
       "source": "AISafety.com",
       "confirmed": true,
       "category": "ea",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-rechDiPsheDa0DD4G",
+      "name": "AI Risk, Evaluation, and Governance",
+      "start": "2027-03-31",
+      "end": "2027-04-01",
+      "deadline": null,
+      "location": "Berkeley, USA",
+      "city": "Berkeley",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "Simons Institute for the Theory of Computing",
+      "cost": "Free",
+      "url": "https://simons.berkeley.edu/workshops/ai-risk-evaluation-governance-0",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "governance",
       "women": false,
       "major": true
     },
@@ -454,6 +834,25 @@
       "major": true
     },
     {
+      "id": "aisafety-recs1rcLRF55xThwr",
+      "name": "AI Transparency Conference (AITC) 2027",
+      "start": "2027-06-28",
+      "end": "2027-06-30",
+      "deadline": null,
+      "location": "Nuremberg, Germany",
+      "city": "Nuremberg",
+      "mode": "in-person",
+      "type": "Conference",
+      "host": "COAI gGmbH",
+      "cost": "",
+      "url": "https://aitc2027.cc/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
       "id": "aisafety-recqJsBTgXLslGo2C",
       "name": "AI Safety Forum 2027",
       "start": "2027-07-06",
@@ -551,12 +950,48 @@
   ],
   "route": [
     {
+      "city": "Leeds",
+      "location": "Leeds, UK",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "ids": [
+        "aisafety-recZdlNeFOYiTG6dv"
+      ]
+    },
+    {
       "city": "San Francisco",
       "location": "San Francisco, USA",
       "start": "2027-01-07",
       "end": "2027-01-07",
       "ids": [
         "aisafety-recTGFh7oGiV0R9D0"
+      ]
+    },
+    {
+      "city": "Edison",
+      "location": "Edison, USA",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "ids": [
+        "aisafety-reccxcl10OFqMng3I"
+      ]
+    },
+    {
+      "city": "Montréal",
+      "location": "Montréal, Canada",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "ids": [
+        "aisafety-rectwY3k9VJ6YfGv0"
+      ]
+    },
+    {
+      "city": "Bengaluru",
+      "location": "Bengaluru, India",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "ids": [
+        "aisafety-recCOPEvrmMHGUM1U"
       ]
     },
     {
@@ -575,6 +1010,15 @@
       "end": "2027-02-04",
       "ids": [
         "aisafety-rec7dAReOncFJBHPk"
+      ]
+    },
+    {
+      "city": "Berlin",
+      "location": "Berlin, Germany",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "ids": [
+        "aisafety-rectGNvKLdmlcqvs5"
       ]
     },
     {
@@ -597,6 +1041,15 @@
       ]
     },
     {
+      "city": "Copenhagen",
+      "location": "Copenhagen, Denmark",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "ids": [
+        "aisafety-recgBRnKbBH4KUz73"
+      ]
+    },
+    {
       "city": "London",
       "location": "London, UK",
       "start": "2027-03-13",
@@ -612,6 +1065,15 @@
       "end": "2027-03-21",
       "ids": [
         "aisafety-rec9PPW15ifwaxW8K"
+      ]
+    },
+    {
+      "city": "Berkeley",
+      "location": "Berkeley, USA",
+      "start": "2027-03-31",
+      "end": "2027-04-01",
+      "ids": [
+        "aisafety-rechDiPsheDa0DD4G"
       ]
     },
     {
@@ -659,6 +1121,15 @@
       "ids": [
         "geneva-ai-summit-2027",
         "ai-for-good-2027"
+      ]
+    },
+    {
+      "city": "Nuremberg",
+      "location": "Nuremberg, Germany",
+      "start": "2027-06-28",
+      "end": "2027-06-30",
+      "ids": [
+        "aisafety-recs1rcLRF55xThwr"
       ]
     },
     {
