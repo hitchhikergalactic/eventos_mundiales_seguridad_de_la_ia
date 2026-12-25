@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:19:57.147Z",
+  "generatedAt": "2026-12-25T14:16:42.106Z",
   "sources": [
     {
       "name": "AISafety.com",
@@ -425,7 +425,7 @@
       "mode": "in-person",
       "type": "Workshop",
       "host": "Safe AI Germany (SAIGE)",
-      "cost": "Free",
+      "cost": "Free (assistance available)",
       "url": "https://safeaigermany.org/programmes/journalists-workshop/",
       "source": "AISafety.com",
       "confirmed": true,
@@ -838,7 +838,7 @@
       "name": "AI Transparency Conference (AITC) 2027",
       "start": "2027-06-28",
       "end": "2027-06-30",
-      "deadline": null,
+      "deadline": "2027-03-31",
       "location": "Nuremberg, Germany",
       "city": "Nuremberg",
       "mode": "in-person",
