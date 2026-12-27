@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:16:42.106Z",
+  "generatedAt": "2026-12-27T13:56:50.565Z",
   "sources": [
     {
       "name": "AISafety.com",
@@ -111,25 +111,6 @@
       "major": false
     },
     {
-      "id": "aisafety-recZdlNeFOYiTG6dv",
-      "name": "PauseAI Leeds – Intro Event",
-      "start": "2027-01-04",
-      "end": "2027-01-04",
-      "deadline": "2027-01-04",
-      "location": "Leeds, UK",
-      "city": "Leeds",
-      "mode": "in-person",
-      "type": "Meetup",
-      "host": "PauseAI",
-      "cost": "Free",
-      "url": "https://luma.com/37s6mwv8",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
       "id": "aisafety-recy2izpvhK8L82Ba",
       "name": "Win4AISafety Winter Challenge 2027",
       "start": "2027-01-04",
@@ -180,6 +161,25 @@
       "host": "AI Plans",
       "cost": "Free",
       "url": "https://ai-plans.com/event/legal-discovery-x-mechanistic-interpretability-research-sprint",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recZdlNeFOYiTG6dv",
+      "name": "PauseAI Leeds – Intro Event",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "deadline": "2027-01-09",
+      "location": "Leeds, UK",
+      "city": "Leeds",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "PauseAI",
+      "cost": "Free",
+      "url": "https://luma.com/37s6mwv8",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -949,15 +949,6 @@
     }
   ],
   "route": [
-    {
-      "city": "Leeds",
-      "location": "Leeds, UK",
-      "start": "2027-01-04",
-      "end": "2027-01-04",
-      "ids": [
-        "aisafety-recZdlNeFOYiTG6dv"
-      ]
-    },
     {
       "city": "San Francisco",
       "location": "San Francisco, USA",
