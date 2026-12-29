@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:56:50.565Z",
+  "generatedAt": "2026-12-29T15:25:26.617Z",
   "sources": [
     {
       "name": "AISafety.com",
@@ -48,25 +48,6 @@
       "category": "safety",
       "women": false,
       "major": true
-    },
-    {
-      "id": "aisafety-reczfT9cFKaIXrAnd",
-      "name": "AI & You Interactive Film Screening",
-      "start": "2026-12-28",
-      "end": "2026-12-28",
-      "deadline": "2026-12-28",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Other",
-      "host": "PauseAI UK",
-      "cost": "Free",
-      "url": "https://luma.com/vl7njt4p",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
     },
     {
       "id": "aisafety-recBGQeaudwRaXeGR",
@@ -145,6 +126,25 @@
       "major": false
     },
     {
+      "id": "aisafety-recSSSeP8TFb9WH5n",
+      "name": "[VASH] Vancouver AI Safety Weekly Meetup & Coworking",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "deadline": "2027-01-07",
+      "location": "Vancouver, Canada",
+      "city": "Vancouver",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "Vancouver AI Safety Hub (VASH)",
+      "cost": "Free",
+      "url": "https://luma.com/52ihhv9g",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-recTGFh7oGiV0R9D0",
       "name": "Meetup: Academics pivoting to AIS (PhD)",
       "start": "2027-01-07",
@@ -157,25 +157,6 @@
       "host": "AI Safety San Francisco",
       "cost": "Free",
       "url": "https://luma.com/aisafety-academics",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": false
-    },
-    {
-      "id": "aisafety-rec0RamZ2cBiwHhpb",
-      "name": "Legal Discovery x Interpretability and Evals Research Sprint",
-      "start": "2027-01-08",
-      "end": "2027-01-09",
-      "deadline": "2027-01-08",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Hackathon",
-      "host": "AI Plans",
-      "cost": "Free",
-      "url": "https://ai-plans.com/event/legal-discovery-x-mechanistic-interpretability-research-sprint",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -446,6 +427,25 @@
       "confirmed": true,
       "category": "safety",
       "women": true,
+      "major": false
+    },
+    {
+      "id": "aisafety-rec0RamZ2cBiwHhpb",
+      "name": "Legal Discovery x Interpretability and Evals Research Sprint",
+      "start": "2027-01-23",
+      "end": "2027-01-25",
+      "deadline": "2027-01-23",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Hackathon",
+      "host": "AI Plans",
+      "cost": "Free",
+      "url": "https://ai-plans.com/event/legal-discovery-x-mechanistic-interpretability-research-sprint",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
       "major": false
     },
     {
@@ -1117,12 +1117,12 @@
   ],
   "route": [
     {
-      "city": "San Francisco",
-      "location": "San Francisco, USA",
+      "city": "Vancouver",
+      "location": "Vancouver, Canada",
       "start": "2027-01-07",
       "end": "2027-01-07",
       "ids": [
-        "aisafety-recTGFh7oGiV0R9D0"
+        "aisafety-recSSSeP8TFb9WH5n"
       ]
     },
     {
