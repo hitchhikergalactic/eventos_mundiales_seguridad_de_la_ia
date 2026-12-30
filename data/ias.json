@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T15:25:26.617Z",
+  "generatedAt": "2026-12-30T14:41:36.808Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 39,
+      "count": 41,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
@@ -28,44 +28,6 @@
       "host": "Via Lattea",
       "cost": "Free",
       "url": "https://vialattea.org/workshops/",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": true
-    },
-    {
-      "id": "aisafety-recBGQeaudwRaXeGR",
-      "name": "CA AI Safety Advocacy Bootcamp",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "deadline": "2026-12-29",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Workshop",
-      "host": "California Advocacy for Pacing and Safeguards (CAPS)",
-      "cost": "Free",
-      "url": "https://luma.com/aen3v4m2",
-      "source": "AISafety.com",
-      "confirmed": true,
-      "category": "safety",
-      "women": false,
-      "major": true
-    },
-    {
-      "id": "aisafety-recAuu901fgvmutjl",
-      "name": "PauseAI en Español: How to Talk About AI Risk and the Pause",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "deadline": "2026-12-29",
-      "location": null,
-      "city": null,
-      "mode": "online",
-      "type": "Workshop",
-      "host": "PauseAI en Español",
-      "cost": "Free",
-      "url": "https://luma.com/6hlgjyf3",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -111,6 +73,25 @@
       "major": false
     },
     {
+      "id": "aisafety-recEy86MUPofE3T8C",
+      "name": "SF In-Person Meeting",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "deadline": "2027-01-06",
+      "location": "San Francisco, USA",
+      "city": "San Francisco",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "Stop The AI Race",
+      "cost": "Free",
+      "url": "https://luma.com/6r3cbgix",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-recSSSeP8TFb9WH5n",
       "name": "[VASH] Vancouver AI Safety Weekly Meetup & Coworking",
       "start": "2027-01-07",
@@ -130,18 +111,18 @@
       "major": false
     },
     {
-      "id": "aisafety-recTGFh7oGiV0R9D0",
-      "name": "Meetup: Academics pivoting to AIS (PhD)",
+      "id": "aisafety-recWpH8sUOipi7aOv",
+      "name": "Hidden-State Similarity Predicts Re-Elicitation After Inoculation Prompting",
       "start": "2027-01-07",
       "end": "2027-01-07",
       "deadline": "2027-01-07",
-      "location": "San Francisco, USA",
-      "city": "San Francisco",
-      "mode": "in-person",
-      "type": "Meetup",
-      "host": "AI Safety San Francisco",
+      "location": "Montréal, Canada",
+      "city": "Montréal",
+      "mode": "hybrid",
+      "type": "Talk",
+      "host": "AI Safety Montréal",
       "cost": "Free",
-      "url": "https://luma.com/aisafety-academics",
+      "url": "https://luma.com/lz0lj3nc",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -168,8 +149,27 @@
       "major": false
     },
     {
+      "id": "aisafety-recr7QtaVYTUENjzN",
+      "name": "PauseAI Stuttgart Meetup",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "deadline": "2027-01-09",
+      "location": "Stuttgart, Germany",
+      "city": "Stuttgart",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "PauseAI Deutschland",
+      "cost": "Free",
+      "url": "https://luma.com/pr8jyr2a",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-reccxcl10OFqMng3I",
-      "name": "Superintelligent AI and Loss of Control",
+      "name": "Superintelligent AI and Loss of Control (Edison)",
       "start": "2027-01-09",
       "end": "2027-01-09",
       "deadline": "2027-01-09",
@@ -218,6 +218,25 @@
       "host": "Berlin Learning & Intelligent Systems Society (BLISS)",
       "cost": "Free",
       "url": "https://luma.com/u07yyszx",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recTGFh7oGiV0R9D0",
+      "name": "Meetup: Academics pivoting to AIS (PhD)",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "deadline": "2027-01-13",
+      "location": "San Francisco, USA",
+      "city": "San Francisco",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "AI Safety San Francisco",
+      "cost": "Free",
+      "url": "https://luma.com/aisafety-academics",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -337,6 +356,25 @@
       "category": "safety",
       "women": false,
       "major": false
+    },
+    {
+      "id": "aisafety-rec3TcZL7pgoTywKp",
+      "name": "PauseAI UCL: Declaration of AI Emergency",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "deadline": "2027-01-19",
+      "location": "London, UK",
+      "city": "London",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "PauseAI UK",
+      "cost": "Free",
+      "url": "https://luma.com/lfkyhavs",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
     },
     {
       "id": "aisafety-rec23238TlO11GTCB",
@@ -950,6 +988,15 @@
   ],
   "route": [
     {
+      "city": "San Francisco",
+      "location": "San Francisco, USA",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "ids": [
+        "aisafety-recEy86MUPofE3T8C"
+      ]
+    },
+    {
       "city": "Vancouver",
       "location": "Vancouver, Canada",
       "start": "2027-01-07",
@@ -977,6 +1024,15 @@
       ]
     },
     {
+      "city": "San Francisco",
+      "location": "San Francisco, USA",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "ids": [
+        "aisafety-recTGFh7oGiV0R9D0"
+      ]
+    },
+    {
       "city": "Bengaluru",
       "location": "Bengaluru, India",
       "start": "2027-01-16",
@@ -986,12 +1042,22 @@
       ]
     },
     {
-      "city": "Davos",
-      "location": "Davos, Suiza",
-      "start": "2027-01-18",
-      "end": "2027-01-22",
+      "city": "London",
+      "location": "London, UK",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
       "ids": [
-        "wef-2027"
+        "aisafety-recghmwj1UBzFHDrS",
+        "aisafety-rec3TcZL7pgoTywKp"
+      ]
+    },
+    {
+      "city": "Stockholm",
+      "location": "Stockholm, Sweden",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "ids": [
+        "aisafety-rec23238TlO11GTCB"
       ]
     },
     {
