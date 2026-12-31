@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T14:41:36.808Z",
+  "generatedAt": "2026-12-31T14:53:21.523Z",
   "sources": [
     {
       "name": "AISafety.com",
       "url": "https://aisafety.com/events",
-      "count": 41,
+      "count": 69,
       "license": "CC-BY-4.0",
       "attribution": "AISafety.com"
     },
@@ -35,18 +35,151 @@
       "major": true
     },
     {
-      "id": "aisafety-recwqhn3vFQCTVknE",
-      "name": "PauseAI Slovakia First Country Call",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "deadline": "2026-12-30",
+      "id": "aisafety-recYCq616sStQqtSf",
+      "name": "Demonstration in Gothenburg to pause AI",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "deadline": "2027-01-02",
+      "location": "Gothenburg, Sweden",
+      "city": "Gothenburg",
+      "mode": "in-person",
+      "type": "Protest",
+      "host": "PauseAI Sverige",
+      "cost": "Free",
+      "url": "https://luma.com/wrrmvxgv",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recklSpuWBY7Wgtx2",
+      "name": "ControlAI Seattle Citizen Group Meeting",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "deadline": "2027-01-03",
+      "location": "Seattle, USA",
+      "city": "Seattle",
+      "mode": "hybrid",
+      "type": "Meetup",
+      "host": "ControlAI Seattle Citizen Group",
+      "cost": "Free",
+      "url": "https://luma.com/jjg6fc1k",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-rechnnfcCVM1OaR9Z",
+      "name": "LA Action Mtg #2 (Sapiens First)",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "deadline": "2027-01-03",
+      "location": "Los Angeles, USA",
+      "city": "Los Angeles",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "Sapiens First",
+      "cost": "Free",
+      "url": "https://partiful.com/e/3NFT6osrJ0uMWN9RFrg1",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-rec6GJOzotrFKn0pg",
+      "name": "PauseAI Australia – January newcomers meet up",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "deadline": "2027-01-03",
       "location": null,
       "city": null,
       "mode": "online",
       "type": "Meetup",
-      "host": "PauseAI",
+      "host": "PauseAI Australia",
       "cost": "Free",
-      "url": "https://luma.com/3e4a2uez",
+      "url": "https://luma.com/qmq03uq8",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recQhGRObJXMC13Op",
+      "name": "PauseAI CZ Brno Meetup",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "deadline": null,
+      "location": "Brno, Czech Republic",
+      "city": "Brno",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "PauseAI CZ",
+      "cost": "Free",
+      "url": "https://www.pauseai.cz/udalosti#setkani-brnenske-pauseai-cz",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-rec5IcQzNcFfhSMdU",
+      "name": "PauseAI Scotland meeting",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "deadline": "2027-01-04",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Meetup",
+      "host": "PauseAI UK",
+      "cost": "Free",
+      "url": "https://luma.com/knbs7joo",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recpzHNtf4GxD1LE6",
+      "name": "Sacramento Day of Action: Demonstration & Vigil",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "deadline": "2027-01-04",
+      "location": "Sacramento, USA",
+      "city": "Sacramento",
+      "mode": "in-person",
+      "type": "Protest",
+      "host": "Stop The AI Race",
+      "cost": "Free",
+      "url": "https://luma.com/day-of-action",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recHHIaWBld9lQ7kw",
+      "name": "Visit Raskin's office and demand AI safety now!",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "deadline": "2027-01-04",
+      "location": "Washington D.C., USA",
+      "city": "Washington D.C.",
+      "mode": "in-person",
+      "type": "Protest",
+      "host": "D.C. AI Safety Collective (DASC)",
+      "cost": "Free",
+      "url": "https://luma.com/x30v225v",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -73,6 +206,44 @@
       "major": false
     },
     {
+      "id": "aisafety-rec2Pevv4wulJPiP2",
+      "name": "AI Reality Check: Watch Party & Discussion",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "deadline": "2027-01-05",
+      "location": "Lakewood, USA",
+      "city": "Lakewood",
+      "mode": "in-person",
+      "type": "Other",
+      "host": "Denver ControlAI Citizen Group",
+      "cost": "Free",
+      "url": "https://www.meetup.com/denver-controlai-action-group/events/318013903/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recrMUikWhCqp4LFu",
+      "name": "PauseAI München Wednesday Meetup",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "deadline": "2027-01-06",
+      "location": "Munich, Germany",
+      "city": "Munich",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "PauseAI München",
+      "cost": "Free",
+      "url": "https://luma.com/j73o347h",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-recEy86MUPofE3T8C",
       "name": "SF In-Person Meeting",
       "start": "2027-01-06",
@@ -85,6 +256,25 @@
       "host": "Stop The AI Race",
       "cost": "Free",
       "url": "https://luma.com/6r3cbgix",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recKd3xD2vauEgQD0",
+      "name": "The AI emergency: Q&A 3",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "deadline": "2027-01-06",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Meetup",
+      "host": "Firebell",
+      "cost": "Free",
+      "url": "https://partiful.com/e/tMDfTaTeDAz6H3CzjNJd",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -111,6 +301,25 @@
       "major": false
     },
     {
+      "id": "aisafety-reczogHZzVIItg1Wc",
+      "name": "AI Reality Check: Where is AI now and where is it headed?",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "deadline": "2027-01-07",
+      "location": "Los Angeles, USA",
+      "city": "Los Angeles",
+      "mode": "in-person",
+      "type": "Talk",
+      "host": "The KINN",
+      "cost": "Free",
+      "url": "https://luma.com/AICafeJan7",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-recWpH8sUOipi7aOv",
       "name": "Hidden-State Similarity Predicts Re-Elicitation After Inoculation Prompting",
       "start": "2027-01-07",
@@ -130,6 +339,82 @@
       "major": false
     },
     {
+      "id": "aisafety-recjOFDFNb363xwgW",
+      "name": "PauseAI Friesland: First Meetup",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "deadline": "2027-01-07",
+      "location": "Jever, Germany",
+      "city": "Jever",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "PauseAI Deutschland",
+      "cost": "Free",
+      "url": "https://luma.com/5tok36oq",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-rectH8drKPY7qGzOf",
+      "name": "Superintelligent AI and Loss of Control (Boston)",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "deadline": "2027-01-07",
+      "location": "Boston, USA",
+      "city": "Boston",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "AI Safety Awareness Group Boston",
+      "cost": "Free",
+      "url": "https://www.meetup.com/ai-safety-awareness-group-boston/events/317660835/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-recOOxa5thPCORUtD",
+      "name": "The Case for Administrative Regulation of Frontier AI",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "deadline": "2027-01-07",
+      "location": "Stanford, USA",
+      "city": "Stanford",
+      "mode": "hybrid",
+      "type": "Talk",
+      "host": "Stanford Law School AI Initiative",
+      "cost": "Free",
+      "url": "https://law.stanford.edu/event/regulating-frontier-ai/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recqMQIq4ZxdNbGvo",
+      "name": "ControlAI Philadelphia Citizens' Group – First Meeting",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "deadline": "2027-01-09",
+      "location": "Philadelphia, USA",
+      "city": "Philadelphia",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "ControlAI Philadelphia Citizen Group",
+      "cost": "Free",
+      "url": "https://luma.com/3khogvlm",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-recZdlNeFOYiTG6dv",
       "name": "PauseAI Leeds – Intro Event",
       "start": "2027-01-09",
@@ -142,6 +427,25 @@
       "host": "PauseAI",
       "cost": "Free",
       "url": "https://luma.com/37s6mwv8",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recEpc565Mw8rrTeD",
+      "name": "PauseAI Portugal: First Lisbon Meetup",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "deadline": "2027-01-09",
+      "location": "Lisbon, Portugal",
+      "city": "Lisbon",
+      "mode": "in-person",
+      "type": "Meetup",
+      "host": "PauseAI Portugal",
+      "cost": "Free",
+      "url": "https://luma.com/2ycntdrm",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -187,6 +491,25 @@
       "major": true
     },
     {
+      "id": "aisafety-rec7uvEjocB3LRLn1",
+      "name": "ControlAI San Francisco Citizen Group Meeting",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "deadline": "2027-01-10",
+      "location": "San Francisco, USA",
+      "city": "San Francisco",
+      "mode": "hybrid",
+      "type": "Meetup",
+      "host": "ControlAI San Francisco Citizen Group",
+      "cost": "Free",
+      "url": "https://luma.com/xqlvg8sq",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-rectwY3k9VJ6YfGv0",
       "name": "Eight Ways AI Could Lead to Existential Catastrophe",
       "start": "2027-01-12",
@@ -199,6 +522,25 @@
       "host": "AI Safety Montréal",
       "cost": "Free",
       "url": "https://luma.com/ebjjfr6h",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recZJpbZjP21mNfmx",
+      "name": "Pause Is All You Need",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "deadline": "2027-01-12",
+      "location": "Augsburg, Germany",
+      "city": "Augsburg",
+      "mode": "in-person",
+      "type": "Talk",
+      "host": "PauseAI Deutschland, WINitiative",
+      "cost": "Free",
+      "url": "https://luma.com/tgjum4xt",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -237,6 +579,25 @@
       "host": "AI Safety San Francisco",
       "cost": "Free",
       "url": "https://luma.com/aisafety-academics",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recbcOiwibjpN0SB8",
+      "name": "AI Safety Poland Reading Club #21",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "deadline": "2027-01-14",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Other",
+      "host": "AI Safety Poland",
+      "cost": "Free",
+      "url": "https://luma.com/b27ob201",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -301,6 +662,25 @@
       "major": false
     },
     {
+      "id": "aisafety-rec6HYL6fXwXkTs7m",
+      "name": "EA Netherlands UnConference Winter 2027",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "deadline": "2027-01-04",
+      "location": "Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "mode": "in-person",
+      "type": "Conference",
+      "host": "Effective Altruism Netherlands",
+      "cost": "Pay to attend (assistance available)",
+      "url": "https://luma.com/n0utmzyo",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "ea",
+      "women": false,
+      "major": true
+    },
+    {
       "id": "aisafety-recCOPEvrmMHGUM1U",
       "name": "SAFL AI Research Symposium 2027",
       "start": "2027-01-16",
@@ -337,6 +717,25 @@
       "access": "Por invitación; la vía de entrada son los actos paralelos de la semana.",
       "weight": 3,
       "major": true
+    },
+    {
+      "id": "aisafety-reciX1drLYkKeubUw",
+      "name": "Applying to the Australian AI Safety Institute: how-to session",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "deadline": "2027-01-19",
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Talk",
+      "host": "AI Safety Australia and New Zealand (AISANZ)",
+      "cost": "Free",
+      "url": "https://luma.com/ps70k9ap",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
     },
     {
       "id": "aisafety-recghmwj1UBzFHDrS",
@@ -396,6 +795,25 @@
       "major": false
     },
     {
+      "id": "aisafety-recFkns2RzKHMPJkW",
+      "name": "Residency Poster Evening",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "deadline": "2027-01-21",
+      "location": "London, UK",
+      "city": "London",
+      "mode": "in-person",
+      "type": "Other",
+      "host": "Impact First",
+      "cost": "Free",
+      "url": "https://luma.com/impact-f05f",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-rec0RamZ2cBiwHhpb",
       "name": "Legal Discovery x Interpretability and Evals Research Sprint",
       "start": "2027-01-23",
@@ -432,6 +850,25 @@
       "category": "safety",
       "women": false,
       "major": false
+    },
+    {
+      "id": "aisafety-rec3sapKghAgHM1RI",
+      "name": "STAR: Security Training for AI Resilience",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "deadline": "2027-01-10",
+      "location": "Melbourne, Australia",
+      "city": "Melbourne",
+      "mode": "in-person",
+      "type": "Workshop",
+      "host": "AI Safety Australia and New Zealand (AISANZ)",
+      "cost": "Free",
+      "url": "https://staraisec.space/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": true
     },
     {
       "id": "aisafety-rec7dAReOncFJBHPk",
@@ -588,7 +1025,7 @@
     },
     {
       "id": "aisafety-rec3PH7eyf2pieT6p",
-      "name": "Q&A Working in technical AI safety",
+      "name": "Q&A: Working in technical AI safety",
       "start": "2027-02-24",
       "end": "2027-02-24",
       "deadline": "2027-02-24",
@@ -682,6 +1119,25 @@
       "major": false
     },
     {
+      "id": "aisafety-recIYOJhhSB2TyfCh",
+      "name": "March to Freeze AI (Oslo)",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "deadline": "2027-03-13",
+      "location": "Oslo, Norway",
+      "city": "Oslo",
+      "mode": "in-person",
+      "type": "Protest",
+      "host": "PauseAI Norge",
+      "cost": "Free",
+      "url": "https://luma.com/j0wg1hj9",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "id": "aisafety-recbvoUqsd8x3QKHR",
       "name": "March to Freeze AI (San Francisco)",
       "start": "2027-03-13",
@@ -694,6 +1150,44 @@
       "host": "March to Freeze AI",
       "cost": "Free",
       "url": "https://marchtofreeze.ai/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-recjlLB0tbStatAI5",
+      "name": "March to Freeze AI (Washington D.C.)",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "deadline": "2027-03-13",
+      "location": "Washington D.C., USA",
+      "city": "Washington D.C.",
+      "mode": "in-person",
+      "type": "Protest",
+      "host": "D.C. AI Safety Collective (DASC)",
+      "cost": "Free",
+      "url": "https://luma.com/dc-q7vw",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
+      "id": "aisafety-reca4esU8u9lqrK2X",
+      "name": "Rally to Freeze AI",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "deadline": "2027-03-13",
+      "location": "Madrid, Spain",
+      "city": "Madrid",
+      "mode": "in-person",
+      "type": "Protest",
+      "host": "PauseAI en Español",
+      "cost": "Free",
+      "url": "https://luma.com/qagd17bp",
       "source": "AISafety.com",
       "confirmed": true,
       "category": "safety",
@@ -754,6 +1248,25 @@
       "source": "AISafety.com",
       "confirmed": true,
       "category": "governance",
+      "women": false,
+      "major": true
+    },
+    {
+      "id": "aisafety-reccsBWTCdpxrtpjO",
+      "name": "AI Safety Camp (AISC) Final Presentations: 12th Edition",
+      "start": "2027-04-24",
+      "end": "2027-04-26",
+      "deadline": null,
+      "location": null,
+      "city": null,
+      "mode": "online",
+      "type": "Conference",
+      "host": "AI Safety Camp (AISC)",
+      "cost": "Free",
+      "url": "https://www.aisafety.camp/",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
       "women": false,
       "major": true
     },
@@ -834,6 +1347,25 @@
       "major": true
     },
     {
+      "id": "aisafety-reciGzaUhutcGF7cP",
+      "name": "AI: Some Thoughts?",
+      "start": "2027-06-17",
+      "end": "2027-06-17",
+      "deadline": "2027-06-11",
+      "location": "Oxford, UK",
+      "city": "Oxford",
+      "mode": "in-person",
+      "type": "Talk",
+      "host": "Institute for Ethics in AI",
+      "cost": "Free",
+      "url": "https://www.oxford-aiethics.ox.ac.uk/event/institute-ethics-ai-annual-lecture-2027-ai-some-thoughts-cheng-kar-shun-digital-hub-jesus",
+      "source": "AISafety.com",
+      "confirmed": true,
+      "category": "safety",
+      "women": false,
+      "major": false
+    },
+    {
       "end": "2027-06-24",
       "city": "Ginebra",
       "mode": "in-person",
@@ -881,7 +1413,7 @@
       "city": "Nuremberg",
       "mode": "in-person",
       "type": "Conference",
-      "host": "COAI gGmbH",
+      "host": "COAI GmbH",
       "cost": "",
       "url": "https://aitc2027.cc/",
       "source": "AISafety.com",
@@ -988,6 +1520,33 @@
   ],
   "route": [
     {
+      "city": "Gothenburg",
+      "location": "Gothenburg, Sweden",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "ids": [
+        "aisafety-recYCq616sStQqtSf"
+      ]
+    },
+    {
+      "city": "Sacramento",
+      "location": "Sacramento, USA",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "ids": [
+        "aisafety-recpzHNtf4GxD1LE6"
+      ]
+    },
+    {
+      "city": "Lakewood",
+      "location": "Lakewood, USA",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "ids": [
+        "aisafety-rec2Pevv4wulJPiP2"
+      ]
+    },
+    {
       "city": "San Francisco",
       "location": "San Francisco, USA",
       "start": "2027-01-06",
@@ -997,12 +1556,12 @@
       ]
     },
     {
-      "city": "Vancouver",
-      "location": "Vancouver, Canada",
+      "city": "Boston",
+      "location": "Boston, USA",
       "start": "2027-01-07",
       "end": "2027-01-07",
       "ids": [
-        "aisafety-recSSSeP8TFb9WH5n"
+        "aisafety-rectH8drKPY7qGzOf"
       ]
     },
     {
@@ -1012,6 +1571,15 @@
       "end": "2027-01-09",
       "ids": [
         "aisafety-reccxcl10OFqMng3I"
+      ]
+    },
+    {
+      "city": "San Francisco",
+      "location": "San Francisco, USA",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "ids": [
+        "aisafety-rec7uvEjocB3LRLn1"
       ]
     },
     {
@@ -1033,12 +1601,12 @@
       ]
     },
     {
-      "city": "Bengaluru",
-      "location": "Bengaluru, India",
+      "city": "Amsterdam",
+      "location": "Amsterdam, Netherlands",
       "start": "2027-01-16",
       "end": "2027-01-16",
       "ids": [
-        "aisafety-recCOPEvrmMHGUM1U"
+        "aisafety-rec6HYL6fXwXkTs7m"
       ]
     },
     {
@@ -1058,6 +1626,24 @@
       "end": "2027-01-20",
       "ids": [
         "aisafety-rec23238TlO11GTCB"
+      ]
+    },
+    {
+      "city": "London",
+      "location": "London, UK",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "ids": [
+        "aisafety-recFkns2RzKHMPJkW"
+      ]
+    },
+    {
+      "city": "Melbourne",
+      "location": "Melbourne, Australia",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "ids": [
+        "aisafety-rec3sapKghAgHM1RI"
       ]
     },
     {
@@ -1168,6 +1754,15 @@
       "end": "2027-05-30",
       "ids": [
         "aisafety-recRTvZgKiVLNWzeR"
+      ]
+    },
+    {
+      "city": "Oxford",
+      "location": "Oxford, UK",
+      "start": "2027-06-17",
+      "end": "2027-06-17",
+      "ids": [
+        "aisafety-reciGzaUhutcGF7cP"
       ]
     },
     {
